@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>জন্ম ও মৃত্যু নিবন্ধন — রিডিজাইন প্রোটোটাইপ</title>
+<meta name="description" content="বাংলাদেশ জন্ম নিবন্ধন ওয়েবসাইটের স্বতন্ত্র UI/UX রিডিজাইন প্রোটোটাইপ। এটি সরকারি ওয়েবসাইট নয়।">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">মূল অংশে যান</a>
+
+<div class="prototype-bar">⚠ এটি একটি <strong>স্বতন্ত্র UI/UX রিডিজাইন প্রোটোটাইপ</strong> — সরকারি ওয়েবসাইট নয়, এখানে কোনো প্রকৃত আবেদন জমা হয় না।</div>
+
+<div class="top-strip">
+  <div class="wrap">
+    <span class="gov-left">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার | স্থানীয় সরকার বিভাগ</span>
+    <span>
+      কল সেন্টার <a href="tel:16152">16152</a><span class="sep">|</span><button type="button" id="text-size-toggle" aria-pressed="false">লেখা বড় করুন</button><span class="sep">|</span><a class="english" href="#" lang="en" data-demo="English version is not part of this prototype.">English</a>
+    </span>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="হোমপেজ">
+      <span class="emblem" aria-hidden="true">প্রতীক</span>
+      <span>
+        <span class="brand-name">রেজিস্ট্রার জেনারেলের কার্যালয়</span><br>
+        <span class="brand-sub">জন্ম ও মৃত্যু নিবন্ধন</span>
+      </span>
+    </a>
+    <div class="search-box">
+      <label class="skip-link" for="service-search">সেবা খুঁজুন</label>
+      <input id="service-search" type="search" placeholder="সেবা খুঁজুন…" autocomplete="off">
+    </div>
+    <button class="btn btn-primary" type="button" data-demo="এটি প্রোটোটাইপ — লগইন সুবিধা এখানে নেই। প্রকৃত সেবার জন্য অফিসিয়াল ওয়েবসাইট bdris.gov.bd ব্যবহার করুন।">লগইন</button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1>জন্ম থেকে পরিচয় — সহজ, নিরাপদ, সবার জন্য</h1>
+        <p class="lede">নতুন জন্ম ও মৃত্যু নিবন্ধন, তথ্য সংশোধন, সনদ যাচাই — সব সেবা এক জায়গায়, সহজ বাংলায়।</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#services">নতুন জন্ম নিবন্ধন আবেদন</a>
+          <a class="btn btn-outline" href="verify.html">সনদ যাচাই করুন</a>
+        </div>
+        <div class="trust-line">
+          <span>অফিসিয়াল .gov.bd ওয়েবসাইট</span>
+          <span>জন্মের ৪৫ দিনের মধ্যে সম্পূর্ণ ফ্রি</span>
+          <span>কল সেন্টার 16152</span>
+        </div>
+      </div>
+      <aside class="verify-preview" aria-label="সনদ যাচাইয়ের নমুনা">
+        <h2>সনদ যাচাই</h2>
+        <span class="status-pill">✓ সনদটি সঠিক ও সক্রিয়</span>
+        <p class="person">নাম: মোঃ রা*** ইসলাম</p>
+        <div class="qr-row">
+          <div class="qr" data-qr aria-hidden="true"></div>
+          <p class="qr-caption">QR স্ক্যান করে যাচাই করুন</p>
+        </div>
+        <p class="free-line">সম্পূর্ণ ফ্রি • .gov.bd</p>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <section class="block" id="services" aria-labelledby="services-title">
+    <div class="wrap">
+      <h2 class="section-title" id="services-title">আপনি কী করতে চান?</h2>
+      <div class="card-grid" id="service-grid">
+        <a class="service-card" href="#services" data-demo="এটি প্রোটোটাইপ — প্রকৃত আবেদনের জন্য অফিসিয়াল ওয়েবসাইট bdris.gov.bd ব্যবহার করুন।">
+          <span class="service-icon" aria-hidden="true">✚</span>
+          <h3>জন্ম নিবন্ধন আবেদন</h3>
+          <p>নতুন সনদের জন্য অনলাইনে আবেদন করুন</p>
+          <span class="badge">৪৫ দিনে ফ্রি</span>
+        </a>
+        <a class="service-card" href="#services" data-demo="এটি প্রোটোটাইপ — প্রকৃত আবেদনের জন্য অফিসিয়াল ওয়েবসাইট bdris.gov.bd ব্যবহার করুন।">
+          <span class="service-icon" aria-hidden="true">✿</span>
+          <h3>মৃত্যু নিবন্ধন আবেদন</h3>
+          <p>মৃত্যু সনদের জন্য আবেদন করুন</p>
+          <span class="badge">৪৫ দিনে ফ্রি</span>
+        </a>
+        <a class="service-card" href="#services" data-demo="এটি প্রোটোটাইপ — প্রকৃত আবেদনের জন্য অফিসিয়াল ওয়েবসাইট bdris.gov.bd ব্যবহার করুন।">
+          <span class="service-icon" aria-hidden="true">✎</span>
+          <h3>তথ্য সংশোধন</h3>
+          <p>নাম, জন্ম তারিখ বা অন্য তথ্যের ভুল ঠিক করুন</p>
+          <span class="badge">ফি ৫০–১০০ টাকা</span>
+        </a>
+        <a class="service-card" href="#services" data-demo="এটি প্রোটোটাইপ — প্রকৃত আবেদনের জন্য অফিসিয়াল ওয়েবসাইট bdris.gov.bd ব্যবহার করুন।">
+          <span class="service-icon" aria-hidden="true">⎙</span>
+          <h3>সনদ পুনঃমুদ্রণ</h3>
+          <p>হারানো বা নষ্ট সনদের নতুন কপি নিন</p>
+          <span class="badge">ফি ৫০ টাকা</span>
+        </a>
+        <a class="service-card" href="verify.html">
+          <span class="service-icon" aria-hidden="true">✓</span>
+          <h3>সনদ যাচাই</h3>
+          <p>১৭ ডিজিটের নম্বর দিয়ে সনদ সঠিক কিনা দেখুন</p>
+          <span class="badge">ফ্রি</span>
+        </a>
+        <a class="service-card" href="verify.html#status">
+          <span class="service-icon" aria-hidden="true">◷</span>
+          <h3>আবেদনের অবস্থা</h3>
+          <p>আপনার আবেদন এখন কোন ধাপে আছে জানুন</p>
+          <span class="badge">ফ্রি</span>
+        </a>
+      </div>
+      <p class="no-results" id="no-results">দুঃখিত, এই নামে কোনো সেবা পাওয়া যায়নি। অন্য শব্দ দিয়ে খুঁজে দেখুন।</p>
+    </div>
+  </section>
+
+  <!-- Steps -->
+  <section class="block" aria-labelledby="steps-title">
+    <div class="wrap">
+      <h2 class="section-title" id="steps-title">কীভাবে কাজ করে</h2>
+      <div class="steps">
+        <div class="step-card">
+          <span class="step-num" aria-hidden="true">১</span>
+          <div>
+            <h3>অনলাইনে আবেদন করুন</h3>
+            <p>ফরম পূরণ করে আবেদন নম্বর সংরক্ষণ করুন</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num" aria-hidden="true">২</span>
+          <div>
+            <h3>অফিসে কাগজপত্র জমা দিন</h3>
+            <p>ইউনিয়ন পরিষদ / পৌরসভা / সিটি কর্পোরেশন অফিসে কাগজপত্র দেখান</p>
+          </div>
+        </div>
+        <div class="step-card">
+          <span class="step-num" aria-hidden="true">৩</span>
+          <div>
+            <h3>সনদ সংগ্রহ করুন</h3>
+            <p>অনুমোদনের পর SMS পেয়ে সনদ সংগ্রহ করুন</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fees -->
+  <section class="block" aria-labelledby="fee-title">
+    <div class="wrap">
+      <h2 class="section-title" id="fee-title">ফি এক নজরে</h2>
+      <div class="fee-card">
+        <table class="fee-table">
+          <thead>
+            <tr><th scope="col">সেবা</th><th scope="col" class="amount">ফি</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>জন্মের ৪৫ দিনের মধ্যে</td><td class="amount free">০ টাকা (ফ্রি)</td></tr>
+            <tr><td>৪৫ দিন থেকে ৫ বছর</td><td class="amount">২৫ টাকা</td></tr>
+            <tr><td>৫ বছরের পর</td><td class="amount">৫০ টাকা</td></tr>
+            <tr><td>তথ্য সংশোধন (জন্ম তারিখ ১০০, অন্যান্য ৫০)</td><td class="amount">৫০–১০০ টাকা</td></tr>
+            <tr><td>সনদ পুনঃমুদ্রণ</td><td class="amount">৫০ টাকা</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="fee-alert">নির্ধারিত ফির বেশি টাকা কেউ চাইলে কল সেন্টার 16152-এ জানান।</p>
+
+      <div class="warning-card">
+        <h2>⚠ প্রতারণা থেকে সাবধান</h2>
+        <ul>
+          <li>অফিসিয়াল ওয়েবসাইটের ঠিকানা .gov.bd দিয়ে শেষ হয় — ঠিকানা মিলিয়ে নিন</li>
+          <li>OTP বা পাসওয়ার্ড কারো সঙ্গে শেয়ার করবেন না — সরকারি কর্মকর্তা OTP চাইবেন না</li>
+          <li>দালাল ছাড়াই নিজে আবেদন করা যায় — অতিরিক্ত টাকা দেওয়ার প্রয়োজন নেই</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Help -->
+  <section class="block" id="help" aria-labelledby="help-title">
+    <div class="wrap">
+      <h2 class="section-title" id="help-title">সাহায্য</h2>
+      <div class="help-grid">
+        <div class="help-card">
+          <h3><span class="service-icon" aria-hidden="true">☏</span> কল সেন্টার</h3>
+          <p><span class="big">16152</span><br>সরকারি কর্মদিবসে সেবা পাওয়া যায়</p>
+        </div>
+        <div class="help-card">
+          <h3><span class="service-icon" aria-hidden="true">✉</span> ইমেইল</h3>
+          <p><a href="mailto:help@bdris.gov.bd">help@bdris.gov.bd</a></p>
+        </div>
+        <div class="help-card">
+          <h3><span class="service-icon" aria-hidden="true">⌖</span> নিকটস্থ নিবন্ধন অফিস</h3>
+          <p><a href="#help" data-demo="এটি প্রোটোটাইপ — অফিস খোঁজার সুবিধা এখানে নেই।"><u>খুঁজুন →</u></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <h2>রেজিস্ট্রার জেনারেলের কার্যালয়, জন্ম ও মৃত্যু নিবন্ধন</h2>
+      <nav class="footer-links" aria-label="ফুটার">
+        <a href="#services">আইন ২০০৪</a>
+        <a href="#services">বিধিমালা ২০১৮</a>
+        <a href="#help">গোপনীয়তা</a>
+        <a href="#help">যোগাযোগ</a>
+      </nav>
+      <p class="footer-note">সবার আগে দেশ, কল্যাণেই বাংলাদেশ</p>
+    </div>
+    <div class="footer-contact">
+      <p>কল সেন্টার: <a href="tel:16152">16152</a></p>
+      <p><a href="mailto:help@bdris.gov.bd">help@bdris.gov.bd</a></p>
+      <p>অফিসিয়াল ওয়েবসাইট: bdris.gov.bd</p>
+    </div>
+  </div>
+  <div class="footer-prototype wrap">স্বতন্ত্র UI/UX রিডিজাইন প্রোটোটাইপ — a2i UI Design Challenge-এর জন্য তৈরি। এটি সরকারি ওয়েবসাইট নয়; প্রকৃত সেবার জন্য bdris.gov.bd ব্যবহার করুন।</div>
+</footer>
+
+<div class="bottom-nav">
+  <nav aria-label="মোবাইল নেভিগেশন">
+    <a href="index.html" class="active" aria-current="page"><span class="nav-icon" aria-hidden="true">⌂</span><span class="nav-label">হোম</span></a>
+    <a href="#services"><span class="nav-icon" aria-hidden="true">☰</span><span class="nav-label">সেবা</span></a>
+    <a href="verify.html"><span class="nav-icon" aria-hidden="true">✓</span><span class="nav-label">যাচাই</span></a>
+    <a href="#help"><span class="nav-icon" aria-hidden="true">☏</span><span class="nav-label">সাহায্য</span></a>
+  </nav>
+</div>
+
+<dialog class="demo-dialog" id="demo-dialog" aria-labelledby="demo-dialog-title">
+  <h2 id="demo-dialog-title">প্রোটোটাইপ নোটিশ</h2>
+  <p id="demo-dialog-text"></p>
+  <button class="btn btn-primary btn-block" type="button" id="demo-dialog-close">বুঝেছি</button>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
