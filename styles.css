@@ -373,3 +373,4 @@ dialog.demo-dialog h2 { margin-top: 0; }
   html { scroll-behavior: auto; }
   .service-card { transition: none; }
 }
+[hidden] { display: none !important; }
